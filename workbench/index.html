@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>公交失物认领检索</title><link href="/assets/theme.css" rel="stylesheet"><script src="/assets/domain.js" defer></script><script src="/assets/interaction.js" defer></script></head>
+<body><nav class="rail" aria-label="工作区"><a class="mark" href="#dispatch">公交<br>失物处</a><a href="#dispatch">当班检索</a><a href="#candidates">认领候选</a><a href="#review">柜台复核</a><a href="/docs">接口</a></nav>
+<main id="dispatch"><header><p class="deck">站务调度 · 失物招领</p><h1>公交失物认领检索</h1><form id="form"><label>登记单<select id="case"></select></label><label class="wide">公开特征<input id="query" name="query" placeholder="物品、颜色、公开特征"></label><button id="run" type="submit">核对台账</button><details><summary>编辑线路和站序</summary><div id="inputs" class="inputs"></div></details></form></header>
+<section class="kpis" id="metrics" aria-label="认领统计"></section>
+<section class="panel route"><h2>下车后拾获站点</h2><div id="timeline"></div></section>
+<div class="columns"><section id="candidates" class="panel"><h2>在柜候选</h2><div id="results"></div><details><summary>查看驳回记录</summary><div id="rejections"></div></details></section><aside id="review" class="panel"><h2>柜台复核</h2><div id="evidence"></div></aside></div>
+<footer><span id="status" role="status">正在读取入柜记录</span><code id="stamp"></code><button id="download" disabled>下载交接单</button></footer></main></body></html>

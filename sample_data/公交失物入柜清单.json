@@ -1,0 +1,347 @@
+[
+  {
+    "id": "C-6",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    }
+  },
+  {
+    "id": "C-12",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 绿把折伞",
+    "index_text": "雨伞 墨绿 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 12,
+      "found": 891,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-08"
+    }
+  },
+  {
+    "id": "C-22",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿木柄伞",
+    "index_text": "雨伞 墨绿 木柄",
+    "group": "河湾调度站",
+    "facts": {
+      "line": "滨河3",
+      "stop": 14,
+      "found": 936,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄"
+      ],
+      "custody": "held",
+      "desk": "河湾调度站",
+      "shelf": "D-02"
+    }
+  },
+  {
+    "id": "C-23",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 已领同款折伞",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 865,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "claimed",
+      "desk": "北站失物柜",
+      "shelf": "B-06"
+    }
+  },
+  {
+    "id": "C-24",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 早班绿伞",
+    "index_text": "雨伞 墨绿 木柄",
+    "group": "河湾调度站",
+    "facts": {
+      "line": "滨河3",
+      "stop": 11,
+      "found": 520,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄"
+      ],
+      "custody": "held",
+      "desk": "河湾调度站",
+      "shelf": "D-06"
+    }
+  },
+  {
+    "id": "C-31",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "环线二路 · 黑柄绿伞",
+    "index_text": "雨伞 墨绿 折叠",
+    "group": "环线总调度",
+    "facts": {
+      "line": "环线2",
+      "stop": 10,
+      "found": 870,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "环线总调度",
+      "shelf": "J-11"
+    }
+  },
+  {
+    "id": "C-47",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "环线二路 · 橙色书包",
+    "index_text": "书包 橙色 反光",
+    "group": "环线总调度",
+    "facts": {
+      "line": "环线2",
+      "stop": 6,
+      "found": 678,
+      "kind": "书包",
+      "color": "橙色",
+      "marks": [
+        "反光",
+        "双肩"
+      ],
+      "custody": "held",
+      "desk": "环线总调度",
+      "shelf": "J-21"
+    }
+  },
+  {
+    "id": "C-54",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 绿水杯",
+    "index_text": "水杯 墨绿",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 9,
+      "found": 852,
+      "kind": "水杯",
+      "color": "墨绿",
+      "marks": [
+        "保温"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "C-08"
+    }
+  },
+  {
+    "id": "C-6",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞 · 午后修订",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "C-6-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": null,
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    }
+  },
+  {
+    "id": "C-6-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    }
+  },
+  {
+    "id": "C-6-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞 · 冲突回执",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    }
+  },
+  {
+    "id": "C-6",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "滨河三路 · 墨绿折伞",
+    "index_text": "雨伞 墨绿 木柄 折叠",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 10,
+      "found": 864,
+      "kind": "雨伞",
+      "color": "墨绿",
+      "marks": [
+        "木柄",
+        "折叠"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "B-04"
+    }
+  },
+  {
+    "id": "C-54",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "滨河三路 · 绿水杯 · 初次登记",
+    "index_text": "水杯 墨绿",
+    "group": "北站失物柜",
+    "facts": {
+      "line": "滨河3",
+      "stop": 9,
+      "found": 852,
+      "kind": "水杯",
+      "color": "墨绿",
+      "marks": [
+        "保温"
+      ],
+      "custody": "held",
+      "desk": "北站失物柜",
+      "shelf": "C-08"
+    }
+  }
+]

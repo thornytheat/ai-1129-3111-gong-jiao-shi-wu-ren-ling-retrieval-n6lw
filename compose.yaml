@@ -1,0 +1,11 @@
+name: search3111
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-18210}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/healthz', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 8

@@ -1,0 +1,69 @@
+[
+  {
+    "key": "primary",
+    "label": "滨河三路雨伞",
+    "judgments": {
+      "C-6": 3,
+      "C-12": 2,
+      "C-22": 1
+    },
+    "request": {
+      "text": "雨伞 墨绿 木柄",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "line": "滨河3",
+        "stop": 9,
+        "lost": 826,
+        "kind": "雨伞",
+        "color": "墨绿",
+        "marks": [
+          "木柄",
+          "折叠"
+        ]
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "橙色儿童书包",
+    "judgments": {
+      "C-47": 3
+    },
+    "request": {
+      "text": "橙色 书包 反光",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "line": "环线2",
+        "stop": 5,
+        "lost": 645,
+        "kind": "书包",
+        "color": "橙色",
+        "marks": [
+          "反光"
+        ]
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "无可认领物品",
+    "judgments": {},
+    "request": {
+      "text": "钥匙 黑色",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "line": "滨河3",
+        "stop": 9,
+        "lost": 826,
+        "kind": "钥匙",
+        "color": "黑色",
+        "marks": [
+          "圆环"
+        ]
+      }
+    }
+  }
+]
