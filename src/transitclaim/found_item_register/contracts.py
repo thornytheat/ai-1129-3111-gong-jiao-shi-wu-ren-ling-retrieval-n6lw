@@ -15,6 +15,7 @@ class CustodyRecord:
     index_text: str
     group: str
     facts: dict[str, Any]
+    digest: str
 
     def business_row(self):
         return {**self.facts,'id':self.key}

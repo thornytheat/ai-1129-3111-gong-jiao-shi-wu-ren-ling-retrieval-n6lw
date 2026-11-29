@@ -12,6 +12,12 @@ def lexical(request, records):
         return {}
     bags={found_item.key:Counter(word.term for word in tokenize(found_item.index_text)) for found_item in records}
     titles={found_item.key:Counter(word.term for word in tokenize(found_item.title)) for found_item in records}
+    return lexical_scores(terms,bags,titles)
+
+
+def lexical_scores(terms,bags,titles):
+    if not terms or not bags:
+        return {}
     mean=fmean(sum(vector.values()) for vector in bags.values()) or 1
     frequencies=Counter(word for vector in bags.values() for word in vector.keys()&terms)
     total=len(bags)

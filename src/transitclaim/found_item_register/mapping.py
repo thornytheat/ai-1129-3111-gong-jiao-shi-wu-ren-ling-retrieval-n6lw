@@ -69,7 +69,7 @@ def matches(value,spec):
     return conforms(spec,value)
 
 
-def record(ref,entry,release,left,right):
+def record(ref,entry,release,left,right,digest):
     raw=entry.get('facts')
     if not isinstance(raw,dict):
         raise ValueError('业务字段缺失或类型异常')
@@ -85,7 +85,7 @@ def record(ref,entry,release,left,right):
     facets=tuple(entry.get(name) for name in ('title','index_text','group'))
     if any(not atomic(text,'text') for text in facets):
         raise ValueError('需完整登记描述字段')
-    return CustodyRecord(ref,entry['revision'],release,left,right,entry['status'],*facets,selected)
+    return CustodyRecord(ref,entry['revision'],release,left,right,entry['status'],*facets,selected,digest)
 
 
 
@@ -145,7 +145,7 @@ def materialize(events, moment):
                 issues.add((entity,'已下架'))
                 continue
             try:
-                accepted.append(record(entity,data,utc(signed),utc(begin),utc(expire) if expire else None))
+                accepted.append(record(entity,data,utc(signed),utc(begin),utc(expire) if expire else None,checksum))
             except ValueError as error:
                 issues.add((entity,str(error)))
     fingerprint=hashlib.sha256(canonical([(a.key,a.revision,a.title,a.group,a.index_text,a.facts) for a in accepted]).encode()).hexdigest()

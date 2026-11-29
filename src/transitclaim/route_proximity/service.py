@@ -38,9 +38,8 @@ def fuse(channels, weights=None, constant=CONSTANT):
     return combined,by_id,by_channel
 
 
-def retrieve(request,view):
-    text_scores=lexical(request,view.rows)
-    business_rows=tuple(record.business_row() for record in view.rows)
+def collect(request,rows,text_scores):
+    business_rows=tuple(record.business_row() for record in rows)
     facts={found_item['id']:signal(found_item,request.claim_details,business_rows) for found_item in business_rows}
     domain_scores={key:detail[0] for key,detail in facts.items()}
     channels={'text':text_scores,'domain':domain_scores}
@@ -48,3 +47,7 @@ def retrieve(request,view):
     candidates=tuple(ClaimCandidate(key,blended[key],ranks[key],{name:channels[name][key] for name in ranks[key]},facts[key][1])
                      for key in sorted(blended,key=lambda key:(-blended[key],key)))
     return RecallResult(candidates,{name:tuple(positions) for name,positions in rankings.items()},len(business_rows))
+
+
+def retrieve(request,view):
+    return collect(request,view.rows,lexical(request,view.rows))

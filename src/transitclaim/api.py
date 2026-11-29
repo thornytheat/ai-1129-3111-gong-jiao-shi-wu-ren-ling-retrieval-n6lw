@@ -9,6 +9,8 @@ from .settings import TITLE, ROLE, FORM, SCENARIO, case_records, source_records,
 from .claim_intake.contracts import RequestError
 from .claim_intake.service import FIELD_RULES,describe_request,parse
 from .found_item_register.service import snapshot,snapshot_receipt
+from .index_serving.contracts import ServingBusy
+from .index_serving.service import run_served_search
 
 app=FastAPI(title=TITLE,summary=SCENARIO,redoc_url=None)
 router=APIRouter(prefix='/api/v1')
@@ -20,7 +22,12 @@ def invalid(request,error):
     return JSONResponse({'fields':error.errors,'code':'REQUEST_INVALID'},422)
 
 
+def busy(request,error):
+    return JSONResponse({**error.receipt,'code':'SERVING_INCOMPLETE'},503)
+
+
 app.add_exception_handler(RequestError,invalid)
+app.add_exception_handler(ServingBusy,busy)
 
 
 @app.get('/healthz')
@@ -59,6 +66,22 @@ def handler(stage,operation_name):
 
 for operation,step in (('claim_intake', 'request'), ('found_item_register', 'snapshot'), ('route_proximity', 'recall'), ('custody_check', 'eligibility'), ('claim_confidence', 'ranking'), ('handover_journal', 'audit'), ('search', 'audit')):
     router.add_api_route('/'+operation,handler(Stage(step),operation),methods=['POST'],summary=f'{FORM} · {operation}')
+
+
+@router.post('/index_serving',summary=f'{FORM} · index_serving')
+def served(document:Payload):
+    if not isinstance(document,dict) or not isinstance(document.get('request'),dict):
+        raise RequestError({'request':'应提供 request 查询单'})
+    try:
+        return run_served_search(document['request'],ledger=document.get('ledger'),
+                                 supplements=document.get('supplements',()),
+                                 withdrawals=document.get('withdrawals',()),
+                                 deadline_ms=document.get('deadline_ms',100.0),
+                                 settle_rebuild=bool(document.get('settle_rebuild',False))).receipt()
+    except RequestError:
+        raise
+    except ValueError as rejected:
+        raise RequestError({'scenario':str(rejected)}) from rejected
 
 
 @router.get('/cases/{key}/result')

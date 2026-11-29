@@ -35,3 +35,4 @@ docker compose exec -T app python -m transitclaim.cli evaluate --cutoff 5
 | `custody_check` | `/api/v1/custody_check` |
 | `claim_confidence` | `/api/v1/claim_confidence` |
 | `handover_journal` | `/api/v1/handover_journal` |
+| `index_serving` | `/api/v1/index_serving` |
